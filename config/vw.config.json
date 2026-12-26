@@ -1,0 +1,13 @@
+{
+    "ffmpeg":  "",
+    "ffprobe":  "",
+    "magick":  "",
+    "font":  "",
+    "outdir":  "",
+    "defaults":  {
+                     "skeleton":  16,
+                     "max":  36,
+                     "cols":  5,
+                     "panel":  "medium"
+                 }
+}

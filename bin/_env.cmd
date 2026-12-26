@@ -1,0 +1,16 @@
+@echo off
+rem Self-contained environment. All paths are derived from this package's location.
+for %%I in ("%~dp0..") do set "SIGHT_HOME=%%~fI"
+set "SIGHT_TOOLS=%SIGHT_HOME%\tools"
+set "VW_CONFIG=%SIGHT_HOME%\config\vw.config.json"
+set "VW_FFMPEG=%SIGHT_TOOLS%\video-watch\ffmpeg-master-latest-win64-gpl\bin\ffmpeg.exe"
+set "VW_FFPROBE=%SIGHT_TOOLS%\video-watch\ffmpeg-master-latest-win64-gpl\bin\ffprobe.exe"
+set "VW_MAGICK=%SIGHT_TOOLS%\video-watch\ImageMagick\magick.exe"
+set "VW_FONT=%SIGHT_HOME%\fonts\consola.ttf"
+set "BILI_CLI_HOME=%SIGHT_HOME%\state\bili-cli"
+set "HF_HOME=%SIGHT_HOME%\models\huggingface"
+set "HF_HUB_OFFLINE=1"
+set "HF_HUB_DISABLE_XET=1"
+set "HF_ENDPOINT=https://hf-mirror.com"
+set "PYTHONIOENCODING=utf-8"
+set "PATH=%SIGHT_TOOLS%\video-watch\venv\Scripts;%SIGHT_TOOLS%\video-watch\ffmpeg-master-latest-win64-gpl\bin;%SIGHT_TOOLS%\video-watch\ImageMagick;%SIGHT_TOOLS%\bili-cli\venv314\Scripts;%PATH%"

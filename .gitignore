@@ -1,0 +1,45 @@
+# Runtime state & credentials (NEVER commit to GitHub)
+state/
+credential.json
+pending_login.json
+owner.json
+device.json
+audit.log
+login_qrcode.png
+
+# Media, working dirs, and generated outputs
+work/
+out/
+clips/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.flv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.srt
+*.vtt
+*.ass
+*.part.*
+
+# Python caches & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# Large binaries, local Python runtimes, venvs, and model weights (>100 MB exceeds GitHub limit)
+models/
+runtime/
+tools/video-watch/venv/
+tools/bili-cli/venv314/
+tools/video-watch/ffmpeg-master-latest-win64-gpl/
+tools/video-watch/ImageMagick/
