@@ -1,5 +1,7 @@
 # 视听 — 给 AI Agent 的本地「看视频 + 听声音」工具包
 
+**中文** | [English](README.en.md)
+
 > **甩来一条视频链接，剩下的「看」和「听」交给它。**
 > 不用先找字幕，也不用自己拉到最后一秒。
 
@@ -88,7 +90,7 @@ D:\视听\bin\asr-check.cmd D:\clips\demo.mp4 --model small --lang zh
 
 ## 仓库版与完整离线包
 
-- **Git 仓库只跟踪轻量文件**（脚本、配置、文档，共 43 个文件）：`.gitignore` 排除了模型权重、Python 运行时、venv、ffmpeg、ImageMagick 等大体积二进制，避免超过 GitHub 限制。
+- **Git 仓库只跟踪轻量文件**（脚本、配置、文档，共 44 个文件）：`.gitignore` 排除了模型权重、Python 运行时、venv、ffmpeg、ImageMagick 等大体积二进制，避免超过 GitHub 限制。
 - 因此**新克隆的仓库不是开箱即用的完整离线包**：需要按 `requirements-video-watch.txt` / `requirements-bili-cli.txt` 重建 Python 环境，并自行准备 ffmpeg、ImageMagick 和模型；完整离线包（约 1.55 GB）目前不在本仓库内，可自行本地打包或另行通过 GitHub Releases 分发。
 - 包装脚本按自身所在目录推导路径；改目录名/移动位置后，用 `bin\` 下的包装脚本调用即可。
 
@@ -125,7 +127,8 @@ D:\视听\bin\asr-check.cmd D:\clips\demo.mp4 --model small --lang zh
 
 ```text
 D:\视听\
-├─ README.md                 本文件
+├─ README.md                 中文说明（本文件）
+├─ README.en.md              英文说明
 ├─ requirements-*.txt        两套 Python 环境的依赖清单
 ├─ bin\                      启动包装脚本（vw / audio-probe / transcribe / asr-check / fetch-bili / bili）
 ├─ config\vw.config.json     默认留空，路径由 bin\_env.cmd 动态注入
